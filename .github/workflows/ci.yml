@@ -37,7 +37,7 @@ jobs:
           echo "$SHA256  $archive" | sha256sum --check
           tar -xzf "$archive" -C "$RUNNER_TEMP" actionlint
       - run: '"$RUNNER_TEMP/actionlint"'
-      - run: shellcheck scripts/*.sh
+      - run: shellcheck install.sh scripts/*.sh
 
   test:
     strategy:
@@ -50,6 +50,11 @@ jobs:
       - run: rustup toolchain install stable --profile minimal && rustup default stable
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
       - run: cargo test --locked
+      # Pull requests only: it downloads the latest release, which must not block a new one.
+      - name: Install script
+        if: github.event_name == 'pull_request'
+        shell: bash
+        run: sh install.sh --bin-dir "$(mktemp -d)"
 
   msrv:
     name: minimum Rust version

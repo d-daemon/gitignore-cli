@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="gitignore-cli">
+  <title>gitignore-cli</title>
+  <desc>Swiss International Typographic Style banner for gitignore-cli in the Tokyo Night night colorway.</desc>
+
+  <style>
+    .bg { fill: #1a1b26; }
+    .panel { fill: #16161e; }
+    .grid { stroke: #292e42; stroke-width: 1; }
+    .rule-strong { stroke: #3b4261; stroke-width: 1.5; }
+    .title {
+      font-family: "Helvetica Neue", Helvetica, Inter, Arial, sans-serif;
+      font-size: 96px;
+      font-weight: 700;
+      letter-spacing: -0.045em;
+      fill: #c0caf5;
+    }
+    .title-accent { fill: #7aa2f7; }
+    .meta {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      fill: #565f89;
+    }
+    .meta-bright { fill: #a9b1d6; }
+    .index {
+      font-family: "Helvetica Neue", Helvetica, Inter, Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      fill: #565f89;
+    }
+    .sub {
+      font-family: "Helvetica Neue", Helvetica, Inter, Arial, sans-serif;
+      font-size: 18px;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+      fill: #9aa5ce;
+    }
+  </style>
+
+  
+  <rect class="bg" width="1280" height="320" />
+
+  
+  <rect class="panel" x="960" y="0" width="320" height="320" />
+
+  
+  <line class="grid" x1="64" y1="0" x2="64" y2="320" />
+  <line class="grid" x1="384" y1="0" x2="384" y2="320" />
+  <line class="grid" x1="672" y1="0" x2="672" y2="320" />
+  <line class="rule-strong" x1="960" y1="0" x2="960" y2="320" />
+  <line class="grid" x1="1216" y1="0" x2="1216" y2="320" />
+
+  <line class="grid" x1="0" y1="64" x2="1280" y2="64" />
+  <line class="rule-strong" x1="0" y1="240" x2="1280" y2="240" />
+
+  
+  <rect x="64" y="0" width="120" height="6" fill="#7aa2f7" />
+  <rect x="184" y="0" width="40" height="6" fill="#bb9af7" />
+  <rect x="224" y="0" width="20" height="6" fill="#7dcfff" />
+
+  
+  <text class="meta" x="64" y="42">SYS // <tspan class="meta-bright">git/.gitignore</tspan></text>
+  <text class="meta" x="384" y="42">CLI // <tspan class="meta-bright">GI</tspan></text>
+  <text class="meta" x="672" y="42">AUTHOR // <tspan class="meta-bright">d-daemon</tspan></text>
+  <text class="meta" x="984" y="42">LANGUAGE // <tspan class="meta-bright">Rust</tspan></text>
+
+  
+  <text class="title" x="60" y="182">gitignore<tspan class="title-accent">-cli</tspan></text>
+
+  
+  <text class="sub" x="64" y="286">Standalone template fetcher &amp; combiner for .gitignore</text>
+
+  <g transform="translate(672, 272)">
+    <rect x="0" y="0" width="8" height="8" fill="#7aa2f7" />
+    <text class="index" x="16" y="8">ROOT</text>
+
+    <rect x="82" y="0" width="8" height="8" fill="#bb9af7" />
+    <text class="index" x="98" y="8">GLOBAL</text>
+
+    <rect x="178" y="0" width="8" height="8" fill="#9ece6a" />
+    <text class="index" x="194" y="8">COMMUNITY</text>
+  </g>
+
+  
+  <g transform="translate(984, 88)">
+    
+    <rect x="0" y="0" width="128" height="44" fill="#7aa2f7" />
+    <circle cx="176" cy="22" r="22" fill="#24283b" stroke="#7dcfff" stroke-width="2" />
+    <circle cx="176" cy="22" r="7" fill="#7dcfff" />
+
+    
+    <rect x="0" y="56" width="60" height="32" fill="#bb9af7" />
+    <rect x="72" y="56" width="136" height="32" fill="#24283b" />
+    <line x1="72" y1="72" x2="208" y2="72" stroke="#565f89" stroke-width="2" />
+
+    
+    <rect x="0" y="100" width="96" height="12" fill="#9ece6a" />
+    <rect x="108" y="100" width="44" height="12" fill="#e0af68" />
+    <rect x="164" y="100" width="44" height="12" fill="#f7768e" />
+
+    <rect x="0" y="122" width="152" height="6" fill="#3b4261" />
+    <rect x="164" y="122" width="44" height="6" fill="#3b4261" />
+  </g>
+
+  
+  <text class="meta" x="984" y="286">XDG · CACHE · <tspan class="meta-bright">7D TTL</tspan></text>
+
+  
+  <rect x="0.5" y="0.5" width="1279" height="319" fill="none" stroke="#292e42" stroke-width="1" />
+</svg>
