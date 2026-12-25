@@ -146,11 +146,11 @@ main() {
 
     detect_target
 
+    tar=tar
     if [ "$ext" = zip ]; then
-        has unzip || fail "unzip is required"
-    else
-        has tar || fail "tar is required"
+        tar=$(cygpath -S)/tar.exe
     fi
+    has "$tar" || fail "$tar is required"
 
     trap cleanup EXIT
     trap 'exit 1' HUP INT TERM
@@ -186,10 +186,11 @@ main() {
     actual=$(sha256 "$tmp/$archive")
     [ "${actual%% *}" = "$expected" ] || fail "checksum mismatch for $archive"
 
+    # Relative names work for both Git Bash and Windows programs.
     if [ "$ext" = zip ]; then
-        unzip -q "$tmp/$archive" -d "$tmp"
+        (cd "$tmp" && "$tar" -xf "$archive")
     else
-        tar -xzf "$tmp/$archive" -C "$tmp"
+        (cd "$tmp" && "$tar" -xzf "$archive")
     fi
 
     mkdir -p "$bin_dir" || fail "cannot create $bin_dir; choose another with --bin-dir"
