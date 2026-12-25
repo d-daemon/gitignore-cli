@@ -1,40 +1,104 @@
-# gitignore-cli
+<div align="center">
+    <a href="./media/banner.svg">
+        <img src="./media/banner.svg" alt="gitignore-cli banner">
+    </a>
+</div>
 
-`gi` builds `.gitignore` files from [github/gitignore](https://github.com/github/gitignore) templates.
+<div align="center">
 
-[![CI](https://github.com/d-daemon/gitignore-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/d-daemon/gitignore-cli/actions/workflows/ci.yml)
-[![crates.io](https://img.shields.io/crates/v/gitignore-cli)](https://crates.io/crates/gitignore-cli)
-[![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue)](#license)
+Craft `.gitignore` files from [github/gitignore](https://github.com/github/gitignore)
+templates for your project.
 
-**[Documentation](https://d-daemon.github.io/gitignore-cli/)**
+</div>
 
-```sh
-gi python macos
-```
+<p align="center">
+    <a href="https://crates.io/crates/gitignore-cli">
+        <img src="https://img.shields.io/crates/v/gitignore-cli" alt="crates.io">
+    </a>
+    &nbsp;
+    <a href="https://github.com/d-daemon/gitignore-cli/actions/workflows/ci.yml">
+        <img src="https://github.com/d-daemon/gitignore-cli/actions/workflows/ci.yml/badge.svg" alt="CI">
+    </a>
+    &nbsp;
+    <a href="https://github.com/d-daemon/gitignore-cli/blob/main/LICENSE-MIT">
+        <img src="https://img.shields.io/badge/license-MIT%20or%20Apache--2.0-blue" alt="License">
+    </a>
+</p>
+
+<p align="center">
+  <a href="https://d-daemon.github.io/gitignore-cli/">
+    Documentation
+  </a>
+  ·
+  <a href="https://d-daemon.github.io/gitignore-cli/installation.html">
+    Installation
+  </a>
+  ·
+  <a href="https://d-daemon.github.io/gitignore-cli/configuration.html">
+    Configuration
+  </a>
+
+</p>
+
+<div align="center">
+<img
+    src="./media/create-gitignore.gif"
+    alt="gitignore-cli demo"
+/>
+</div>
 
 ## Features
 
 - **Works offline.** The templates are built into the binary.
-- **Keeps your lines.** Each template goes in a marked section; running `gi` again refreshes only that section.
+- **Keeps your lines.** Each template goes in a marked section;
+  running `gi` again refreshes only that section.
 - **Bundles.** Name the set you add to every project, then add it in one word.
-- **Current, on your terms.** Templates refresh weekly, less often, only when you ask, or never.
+- **Current, on your terms.** Templates refresh weekly, less often, only when
+  you ask, or never.
 
 ## Install
 
+### Curl
+
+Installs `gi` in `~/.local/bin`.
+
 ```sh
-brew install d-daemon/tap/gitignore-cli    # macOS and Linux
-cargo install gitignore-cli --locked       # needs Rust 1.88+ and a C compiler
+curl -fsSL https://raw.githubusercontent.com/d-daemon/gitignore-cli/main/install.sh | sh
+```
+
+### Cargo
+
+```sh
+cargo install gitignore-cli --locked
+```
+
+### Homebrew
+
+```sh
+brew install d-daemon/tap/gitignore-cli
+```
+
+### Mise
+
+```sh
+mise use -g github:d-daemon/gitignore-cli
 ```
 
 Binaries for macOS, Linux and Windows are on the
 [releases page](https://github.com/d-daemon/gitignore-cli/releases). See
-[Installation](https://d-daemon.github.io/gitignore-cli/installation.html) to verify a download.
-
-Using Oh My Zsh? Its `gitignore` plugin also defines `gi`, so remove it from `plugins=(...)`.
-In PowerShell, `gi` means `Get-Item`; see
-[Shell setup](https://d-daemon.github.io/gitignore-cli/shells.html).
+[Installation](https://d-daemon.github.io/gitignore-cli/installation.html) to
+verify a download.
 
 ## Usage
+
+### Basic usage
+
+```sh
+# gi <template>
+gi agents python jupyter # create or updates all templates to .gitignore
+```
+
+### Examples
 
 ```sh
 gi python macos          # create or update ./.gitignore
@@ -49,10 +113,13 @@ Add `--append` to update an existing file without being asked.
 
 ### Bundles and aliases
 
+Create bundles and aliases for commonly used templates.
+
 ```sh
 gi config set bundles.desktop windows macos linux vscode intellij
 gi config set aliases.tf Terraform
 
+# Adds the "desktop" bundle, terraform, and python to .gitignore
 gi desktop tf python
 ```
 

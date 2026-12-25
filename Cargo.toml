@@ -11,7 +11,7 @@ documentation = "https://d-daemon.github.io/gitignore-cli/"
 readme = "README.md"
 keywords = ["gitignore", "git", "cli", "templates"]
 categories = ["command-line-utilities", "development-tools"]
-exclude = ["/.github", "/.gitattributes", "/.gitignore", "/docs", "/scripts", "/about.*"]
+exclude = ["/.github", "/.gitattributes", "/.gitignore", "/docs", "/install.sh", "/scripts", "/about.*"]
 
 [[bin]]
 name = "gi"

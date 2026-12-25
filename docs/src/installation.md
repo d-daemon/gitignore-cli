@@ -9,6 +9,34 @@ brew install d-daemon/tap/gitignore-cli
 This also installs shell completions and man pages. Using the full name tells Homebrew to trust this
 formula only, not the whole tap.
 
+## Install script
+
+For macOS, Linux, and Git Bash or MSYS2 on Windows:
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/d-daemon/gitignore-cli/main/install.sh | sh
+```
+
+The script downloads the [prebuilt binary](#prebuilt-binaries) for your system, checks it against
+`SHA256SUMS` and puts `gi` in `~/.local/bin`. Run it again to upgrade. It does not use `sudo` or edit your
+shell settings, and warns you if that directory is not on your `PATH`.
+
+Pass options after `sh -s --`:
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/d-daemon/gitignore-cli/main/install.sh |
+  sh -s -- --version v0.1.0 --bin-dir ~/bin
+```
+
+| Option | Meaning |
+|---|---|
+| `-b`, `--bin-dir DIR` | Where to put `gi` (default: `~/.local/bin`) |
+| `-v`, `--version VERSION` | Release to install (default: the latest) |
+| `-h`, `--help` | Show the options |
+
+The script installs only the binary. For tab completion, see [Shell setup](shells.md). To uninstall,
+delete `gi`.
+
 ## Cargo
 
 ```sh
